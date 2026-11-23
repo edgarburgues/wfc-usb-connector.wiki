@@ -1,0 +1,7 @@
+- [Home](https://github.com/edgarburgues/wfc-usb-connector/wiki/Home)
+- [Windows setup](https://github.com/edgarburgues/wfc-usb-connector/wiki/Windows-setup)
+- [Connect your console](https://github.com/edgarburgues/wfc-usb-connector/wiki/Connect-your-console)
+- [DNS and compatibility](https://github.com/edgarburgues/wfc-usb-connector/wiki/DNS-and-compatibility)
+- [Troubleshooting](https://github.com/edgarburgues/wfc-usb-connector/wiki/Troubleshooting)
+- [Command line](https://github.com/edgarburgues/wfc-usb-connector/wiki/Command-line)
+- [Inicio en español](https://github.com/edgarburgues/wfc-usb-connector/wiki/Inicio-en-espanol)
